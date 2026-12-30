@@ -1,5 +1,5 @@
 // saves the page so it works offline after the first visit
-const STORE = 'cold-case-3709ea5e9d';
+const STORE = 'cold-case-664bfe9f8e';
 const FILES = ['./', 'page.js', 'page.css', 'archive.webp', 'icon.svg'];
 
 self.addEventListener('install', (event) => {
